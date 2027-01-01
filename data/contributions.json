@@ -1,11 +1,11 @@
 {
   "username": "andreadellacorte3",
-  "generated_at": "2026-12-31T14:29:08+00:00",
+  "generated_at": "2027-01-01T14:55:46+00:00",
   "stats": {
-    "total": 133,
-    "current_streak": 16,
+    "total": 134,
+    "current_streak": 17,
     "longest_streak": 39,
-    "active_days": 81,
+    "active_days": 82,
     "best_day": {
       "date": "2026-10-23",
       "count": 11
@@ -23,7 +23,8 @@
       "2026-09": 14,
       "2026-10": 35,
       "2026-11": 40,
-      "2026-12": 28
+      "2026-12": 29,
+      "2027-01": 0
     }
   },
   "days": [
@@ -1869,6 +1870,11 @@
     },
     {
       "date": "2026-12-31",
+      "count": 1,
+      "level": 1
+    },
+    {
+      "date": "2027-01-01",
       "count": 0,
       "level": 0
     }
